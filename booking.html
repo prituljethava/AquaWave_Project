@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaWave | Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-icon">🌊</span><span>Aqua<span>Wave</span><small>SWIMMING ACADEMY</small></span></a>
+  <nav class="main-nav"><a href="index.html">Home</a><a href="courses.html">Courses</a><a class="active" href="booking.html">Booking</a><a href="about.html">About</a></nav>
+  <a class="header-cta" href="courses.html">View Courses <span>↗</span></a>
+</header>
+
+<main>
+  <section class="page-hero booking-hero">
+    <div><p class="eyebrow">TAKE THE FIRST STEP</p><h1>Save your spot.<br><em>Start swimming.</em></h1><p>Share your details and preferred date to make a sample booking request.</p></div>
+    <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1200&q=85" alt="Bright swimming pool ready for a session">
+  </section>
+  <section class="booking-layout">
+    <div class="booking-aside"><p class="eyebrow">BOOKING DETAILS</p><h2>Let's get you<br>in the water.</h2><p>Choose your course and preferred date. This demo form will show a confirmation message on this page.</p><img src="https://images.unsplash.com/photo-1560090995-01632a28895b?auto=format&fit=crop&w=900&q=85" alt="Blue pool water"><div class="aside-note"><span>✓</span> Choose a course that suits your skill level</div><div class="aside-note"><span>✓</span> Select a date from today onward</div></div>
+    <form class="booking-form" id="bookingForm">
+      <h2>Booking request</h2><p class="form-intro">Fields marked with * are required.</p>
+      <label for="name">Full name *</label><input type="text" id="name" name="name" placeholder="e.g. Priya Patel" required>
+      <label for="email">Email address *</label><input type="email" id="email" name="email" placeholder="you@example.com" required>
+      <label for="course">Choose your course *</label><select id="course" name="course" required><option value="">Select a course</option><option value="Beginner">Beginner — ₹1,500/month</option><option value="Advanced">Advanced — ₹2,500/month</option><option value="Professional">Professional — ₹3,500/month</option></select>
+      <label for="date">Preferred date *</label><input type="date" id="date" name="date" required>
+      <button type="submit" class="btn btn-primary form-submit">Send Booking Request <span>→</span></button>
+      <p id="message" class="form-message" aria-live="polite"></p>
+      <p class="form-disclaimer">Academic demo only: this form does not send emails or save information to a database.</p>
+    </form>
+  </section>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-icon">🌊</span><span>Aqua<span>Wave</span><small>SWIMMING ACADEMY</small></span></a><p>Learn at your pace. Swim with confidence.</p><div class="footer-links"><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="about.html">About</a></div><small>© 2026 AquaWave Swimming Academy · Student project demo</small></footer>
+<script src="script.js"></script>
+</body>
+</html>
